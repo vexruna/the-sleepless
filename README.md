@@ -1,2 +1,2 @@
-# the-nights
-Reaction Combat Precision Platformer made in Godot.
+# 2D-Platformer-Demo
+Precision Platformer made in Godot.
