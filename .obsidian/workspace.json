@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "README.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
@@ -193,6 +193,10 @@
   },
   "active": "6c39d27f3650de33",
   "lastOpenFiles": [
+    "icon.svg",
+    "Spritesheets/S-V2-R.svg",
+    "README.md",
+    "Sunday Nights.md",
     "icon 2.svg",
     "icon 1.svg",
     "project.godot-Is4NnH",
